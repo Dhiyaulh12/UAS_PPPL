@@ -1,0 +1,54 @@
+-------------------------------------------------------------------------------
+Test set: com.pad2lab.runners.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 19, Failures: 1, Errors: 3, Skipped: 0, Time elapsed: 116.7 s <<< FAILURE! -- in com.pad2lab.runners.RunCucumberTest
+Authentication and role based dashboard.User can logout from dashboard -- Time elapsed: 15.80 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Login page should be displayed ==> expected: <true> but was: <false>
+	at com.pad2lab.steps.AuthAndDashboardSteps.theLoginPageShouldBeDisplayed(AuthAndDashboardSteps.java:29)
+	at ✽.the login page should be displayed(classpath:features/authentication-and-dashboard.feature:29)
+
+Student request page and form visibility.Open research request form -- Time elapsed: 16.18 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6df4af5 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63195}, goog:processID: 18068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63195/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b8dbd01132a9eb9c41f487891d447716
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-form-visibility.feature:5)
+
+Student request page and form visibility.Open plant identification form -- Time elapsed: 16.05 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@76ac68b0 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60271}, goog:processID: 16088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60271/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c0933eed481c1e33d43c30c5bd5a3c3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationForm(RequestSubmissionSteps.java:50)
+	at ✽.I open the plant identification form(classpath:features/request-form-visibility.feature:11)
+
+Student request submission flows.Submit a research request -- Time elapsed: 15.95 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6cc8c13c (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56413}, goog:processID: 8536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56413/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: abb87ab874036de3e3629a454ddcbccd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-submission.feature:5)
+

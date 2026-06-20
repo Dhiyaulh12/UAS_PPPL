@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.pad2lab.runners.RunCucumberTest" time="116.684" tests="19" errors="3" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\ASUS\.cache\selenium\chromedriver\win64\149.0.7827.155\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\pppl\padlab-web-automation-tests-presentasi-v6\target\test-classes;D:\pppl\padlab-web-automation-tests-presentasi-v6\target\classes;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-java\4.23.1\selenium-java-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-api\4.23.1\selenium-api-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.23.1\selenium-chrome-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.23.1\selenium-chromium-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-json\4.23.1\selenium-json-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.23.1\selenium-manager-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.23.1\selenium-devtools-v125-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v126\4.23.1\selenium-devtools-v126-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.23.1\selenium-devtools-v127-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.23.1\selenium-devtools-v85-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.23.1\selenium-edge-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.23.1\selenium-firefox-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-http\4.23.1\selenium-http-4.23.1.jar;C:\Users\ASUS\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.23.1\selenium-ie-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.23.1\selenium-remote-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\ASUS\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\ASUS\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ASUS\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\ASUS\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\ASUS\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-api\1.40.0\opentelemetry-api-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-context\1.40.0\opentelemetry-context-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.40.0\opentelemetry-exporter-logging-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.40.0\opentelemetry-sdk-common-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.40.0\opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.40.0\opentelemetry-sdk-extension-autoconfigure-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.40.0-alpha\opentelemetry-api-incubator-1.40.0-alpha.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.40.0\opentelemetry-sdk-trace-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.40.0\opentelemetry-sdk-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.40.0\opentelemetry-sdk-metrics-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.40.0\opentelemetry-sdk-logs-1.40.0.jar;C:\Users\ASUS\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-os\4.23.1\selenium-os-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.23.1\selenium-safari-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-support\4.23.1\selenium-support-4.23.1.jar;C:\Users\ASUS\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\ASUS\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\ASUS\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\ASUS\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\ASUS\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\ASUS\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\ASUS\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\ASUS\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\ASUS\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\ASUS\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite\1.10.3\junit-platform-suite-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.3\junit-platform-suite-api-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.3\junit-platform-suite-engine-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.3\junit-platform-suite-commons-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="demoDelayMs" value="0"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Users\ASUS\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\ASUS\AppData\Local\Temp\surefire7701042715122661100\surefirebooter-20260620092103922_3.jar C:\Users\ASUS\AppData\Local\Temp\surefire7701042715122661100 2026-06-20T09-21-03_737-jvmRun1 surefire-20260620092103922_1tmp surefire_0-20260620092103922_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\pppl\padlab-web-automation-tests-presentasi-v6\target\test-classes;D:\pppl\padlab-web-automation-tests-presentasi-v6\target\classes;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-java\4.23.1\selenium-java-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-api\4.23.1\selenium-api-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.23.1\selenium-chrome-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.23.1\selenium-chromium-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-json\4.23.1\selenium-json-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.23.1\selenium-manager-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.23.1\selenium-devtools-v125-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v126\4.23.1\selenium-devtools-v126-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.23.1\selenium-devtools-v127-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.23.1\selenium-devtools-v85-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.23.1\selenium-edge-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.23.1\selenium-firefox-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-http\4.23.1\selenium-http-4.23.1.jar;C:\Users\ASUS\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.23.1\selenium-ie-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.23.1\selenium-remote-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\ASUS\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\ASUS\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\ASUS\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\ASUS\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\ASUS\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-api\1.40.0\opentelemetry-api-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-context\1.40.0\opentelemetry-context-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.40.0\opentelemetry-exporter-logging-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.40.0\opentelemetry-sdk-common-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.40.0\opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.40.0\opentelemetry-sdk-extension-autoconfigure-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.40.0-alpha\opentelemetry-api-incubator-1.40.0-alpha.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.40.0\opentelemetry-sdk-trace-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.40.0\opentelemetry-sdk-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.40.0\opentelemetry-sdk-metrics-1.40.0.jar;C:\Users\ASUS\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.40.0\opentelemetry-sdk-logs-1.40.0.jar;C:\Users\ASUS\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-os\4.23.1\selenium-os-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.23.1\selenium-safari-driver-4.23.1.jar;C:\Users\ASUS\.m2\repository\org\seleniumhq\selenium\selenium-support\4.23.1\selenium-support-4.23.1.jar;C:\Users\ASUS\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\ASUS\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\ASUS\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\ASUS\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\ASUS\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\ASUS\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\ASUS\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\ASUS\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\ASUS\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\ASUS\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\ASUS\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\ASUS\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\ASUS\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\ASUS\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\ASUS\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ASUS\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite\1.10.3\junit-platform-suite-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.3\junit-platform-suite-api-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.3\junit-platform-suite-engine-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.3\junit-platform-suite-commons-1.10.3.jar;C:\Users\ASUS\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ASUS"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Users\ASUS\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\pppl\padlab-web-automation-tests-presentasi-v6"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="timeoutSeconds" value="12"/>
+    <property name="surefire.real.class.path" value="C:\Users\ASUS\AppData\Local\Temp\surefire7701042715122661100\surefirebooter-20260620092103922_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.3+9-LTS"/>
+    <property name="user.name" value="ASUS"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.3+9"/>
+    <property name="localRepository" value="C:\Users\ASUS\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\ASUS\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="D:\pppl\padlab-web-automation-tests-presentasi-v6"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="headless" value="false"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="baseUrl" value="http://localhost:3000"/>
+    <property name="java.library.path" value="C:\Users\ASUS\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Python314\Scripts\;C:\Python314\;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Users\ASUS\Downloads\apache-maven-3.9.16\bin;C:\apache-maven-3.9.16\bin;C:\Program Files\Downloads\Eclipse Adoptium\jdk-25\bin;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;C:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ASUS\AppData\Roaming\Composer\vendor\bin;C:\Users\ASUS\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.3+9-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="Unauthenticated user is redirected from dashboard to login page" classname="Authentication and role based dashboard" time="3.734">
+    <system-out><![CDATA[
+Scenario: Unauthenticated user is redirected from dashboard to login page &amp#27;[90m# features/authentication-and-dashboard.feature:2&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the dashboard page&amp#27;[0m                                         &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iOpenTheDashboardPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe browser should be redirected to the login page&amp#27;[0m                 &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theBrowserShouldBeRedirectedToTheLoginPage()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Jun 20, 2026 9:21:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Login as mahasiswa using demo account" classname="Authentication and role based dashboard" time="3.227">
+    <system-out><![CDATA[
+Scenario: Login as mahasiswa using demo account    &amp#27;[90m# features/authentication-and-dashboard.feature:6&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the login page&amp#27;[0m                      &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iOpenTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login as mahasiswa using demo account&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iLoginAsMahasiswaUsingDemoAccount()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe mahasiswa dashboard should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theMahasiswaDashboardShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:10 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:10 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Login as asisten using demo account" classname="Authentication and role based dashboard" time="2.806">
+    <system-out><![CDATA[
+Scenario: Login as asisten using demo account    &amp#27;[90m# features/authentication-and-dashboard.feature:11&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the login page&amp#27;[0m                    &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iOpenTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login as asisten using demo account&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iLoginAsAsistenUsingDemoAccount()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe asisten dashboard should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theAsistenDashboardShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:13 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:13 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Login as admin using demo account" classname="Authentication and role based dashboard" time="2.863">
+    <system-out><![CDATA[
+Scenario: Login as admin using demo account    &amp#27;[90m# features/authentication-and-dashboard.feature:16&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the login page&amp#27;[0m                  &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iOpenTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login as admin using demo account&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iLoginAsAdminUsingDemoAccount()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe admin dashboard should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theAdminDashboardShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:16 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Invalid password is rejected" classname="Authentication and role based dashboard" time="2.866">
+    <system-out><![CDATA[
+Scenario: Invalid password is rejected             &amp#27;[90m# features/authentication-and-dashboard.feature:21&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the login page&amp#27;[0m                      &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iOpenTheLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI login with invalid password&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iLoginWithInvalidPassword()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe invalid login error should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theInvalidLoginErrorShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User can logout from dashboard" classname="Authentication and role based dashboard" time="15.795">
+    <failure message="Login page should be displayed ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Login page should be displayed ==> expected: <true> but was: <false>
+	at com.pad2lab.steps.AuthAndDashboardSteps.theLoginPageShouldBeDisplayed(AuthAndDashboardSteps.java:29)
+	at ✽.the login page should be displayed(classpath:features/authentication-and-dashboard.feature:29)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: User can logout from dashboard  &amp#27;[90m# features/authentication-and-dashboard.feature:26&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m       &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI logout from the dashboard&amp#27;[0m        &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iLogoutFromTheDashboard()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mthe login page should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theLoginPageShouldBeDisplayed()&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: Login page should be displayed ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.pad2lab.steps.AuthAndDashboardSteps.theLoginPageShouldBeDisplayed(AuthAndDashboardSteps.java:29)
+	at ✽.the login page should be displayed(classpath:features/authentication-and-dashboard.feature:29)
+&amp#27;[0m
+
+    Embedding failure-screenshot [image/png 135028 bytes]
+
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:21 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:21 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Open research request form" classname="Student request page and form visibility" time="16.18">
+    <error message="Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6df4af5 (tried for 12 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.3&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63195}, goog:processID: 18068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63195/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b8dbd01132a9eb9c41f487891d447716" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6df4af5 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63195}, goog:processID: 18068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63195/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b8dbd01132a9eb9c41f487891d447716
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-form-visibility.feature:5)
+]]></error>
+    <system-out><![CDATA[
+Scenario: Open research request form                 &amp#27;[90m# features/request-form-visibility.feature:2&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                  &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the research request page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestPage()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mI open the research request form&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm()&amp#27;[0m
+      &amp#27;[31morg.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6df4af5 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63195}, goog:processID: 18068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63195/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b8dbd01132a9eb9c41f487891d447716
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-form-visibility.feature:5)
+&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mthe research request form should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theResearchRequestFormShouldBeDisplayed()&amp#27;[0m
+
+    Embedding failure-screenshot [image/png 88389 bytes]
+
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:37 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Open plant identification form" classname="Student request page and form visibility" time="16.051">
+    <error message="Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@76ac68b0 (tried for 12 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.3&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60271}, goog:processID: 16088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60271/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 5c0933eed481c1e33d43c30c5bd5a3c3" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@76ac68b0 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60271}, goog:processID: 16088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60271/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c0933eed481c1e33d43c30c5bd5a3c3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationForm(RequestSubmissionSteps.java:50)
+	at ✽.I open the plant identification form(classpath:features/request-form-visibility.feature:11)
+]]></error>
+    <system-out><![CDATA[
+Scenario: Open plant identification form                 &amp#27;[90m# features/request-form-visibility.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                      &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the plant identification page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationPage()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mI open the plant identification form&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationForm()&amp#27;[0m
+      &amp#27;[31morg.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@76ac68b0 (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60271}, goog:processID: 16088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60271/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c0933eed481c1e33d43c30c5bd5a3c3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationForm(RequestSubmissionSteps.java:50)
+	at ✽.I open the plant identification form(classpath:features/request-form-visibility.feature:11)
+&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mthe plant identification form should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.thePlantIdentificationFormShouldBeDisplayed()&amp#27;[0m
+
+    Embedding failure-screenshot [image/png 87952 bytes]
+
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:21:53 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:21:53 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Open equipment loan form" classname="Student request page and form visibility" time="3.745">
+    <system-out><![CDATA[
+Scenario: Open equipment loan form                 &amp#27;[90m# features/request-form-visibility.feature:14&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the equipment loan page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheEquipmentLoanPage()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI open the equipment loan form&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheEquipmentLoanForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe equipment loan form should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theEquipmentLoanFormShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:09 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Open overtime request form" classname="Student request page and form visibility" time="3.754">
+    <system-out><![CDATA[
+Scenario: Open overtime request form                 &amp#27;[90m# features/request-form-visibility.feature:20&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                  &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the overtime request page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheOvertimeRequestPage()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI open the overtime request form&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheOvertimeRequestForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe overtime request form should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theOvertimeRequestFormShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:13 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:13 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Submit a research request" classname="Student request submission flows" time="15.955">
+    <error message="Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6cc8c13c (tried for 12 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.1&apos;, revision: &apos;656257d8e9&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.3&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56413}, goog:processID: 8536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56413/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: abb87ab874036de3e3629a454ddcbccd" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6cc8c13c (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56413}, goog:processID: 8536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56413/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: abb87ab874036de3e3629a454ddcbccd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-submission.feature:5)
+]]></error>
+    <system-out><![CDATA[
+Scenario: Submit a research request                    &amp#27;[90m# features/request-submission.feature:2&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                    &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the research request page&amp#27;[0m                &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestPage()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mI open the research request form&amp#27;[0m                 &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm()&amp#27;[0m
+      &amp#27;[31morg.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.pad2lab.pages.BasePage$$Lambda/0x0000000013353240@6cc8c13c (tried for 12 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56413}, goog:processID: 8536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56413/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: abb87ab874036de3e3629a454ddcbccd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pad2lab.pages.BasePage.waitForFormField(BasePage.java:116)
+	at com.pad2lab.pages.RequestPage.openForm(RequestPage.java:33)
+	at com.pad2lab.steps.RequestSubmissionSteps.iOpenTheResearchRequestForm(RequestSubmissionSteps.java:27)
+	at ✽.I open the research request form(classpath:features/request-submission.feature:5)
+&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mthe research request form should be displayed&amp#27;[0m   &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theResearchRequestFormShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mI fill and submit the research request form&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iFillAndSubmitTheResearchRequestForm()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mthe request success message should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theRequestSuccessMessageShouldBeDisplayed()&amp#27;[0m
+
+    Embedding failure-screenshot [image/png 88389 bytes]
+
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:17 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Submit a plant identification request" classname="Student request submission flows" time="4.365">
+    <system-out><![CDATA[
+Scenario: Submit a plant identification request          &amp#27;[90m# features/request-submission.feature:10&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                      &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the plant identification page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationPage()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI open the plant identification form&amp#27;[0m               &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenThePlantIdentificationForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe plant identification form should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.thePlantIdentificationFormShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI fill and submit the plant identification form&amp#27;[0m   &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iFillAndSubmitThePlantIdentificationForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe request success message should be displayed&amp#27;[0m   &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theRequestSuccessMessageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:33 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:33 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Submit an equipment loan request" classname="Student request submission flows" time="4.418">
+    <system-out><![CDATA[
+Scenario: Submit an equipment loan request             &amp#27;[90m# features/request-submission.feature:18&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                    &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the equipment loan page&amp#27;[0m                  &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheEquipmentLoanPage()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI open the equipment loan form&amp#27;[0m                   &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheEquipmentLoanForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe equipment loan form should be displayed&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theEquipmentLoanFormShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI fill and submit the equipment loan form&amp#27;[0m       &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iFillAndSubmitTheEquipmentLoanForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe request success message should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theRequestSuccessMessageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:37 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Submit an overtime request" classname="Student request submission flows" time="4.426">
+    <system-out><![CDATA[
+Scenario: Submit an overtime request                   &amp#27;[90m# features/request-submission.feature:26&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                    &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the overtime request page&amp#27;[0m                &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheOvertimeRequestPage()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI open the overtime request form&amp#27;[0m                 &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iOpenTheOvertimeRequestForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe overtime request form should be displayed&amp#27;[0m   &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theOvertimeRequestFormShouldBeDisplayed()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI fill and submit the overtime request form&amp#27;[0m     &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.iFillAndSubmitTheOvertimeRequestForm()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe request success message should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RequestSubmissionSteps.theRequestSuccessMessageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:42 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Unauthenticated user is redirected from admin approvals page" classname="Role based access control" time="2.318">
+    <system-out><![CDATA[
+Scenario: Unauthenticated user is redirected from admin approvals page &amp#27;[90m# features/role-access.feature:2&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI open the admin approvals page&amp#27;[0m                                &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.iOpenTheAdminApprovalsPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe browser should be redirected to the login page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.theBrowserShouldBeRedirectedToTheLoginPage()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Mahasiswa cannot access user management page" classname="Role based access control" time="3.402">
+    <system-out><![CDATA[
+Scenario: Mahasiswa cannot access user management page &amp#27;[90m# features/role-access.feature:6&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as mahasiswa&amp#27;[0m                    &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsMahasiswa()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the user management page&amp#27;[0m                 &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.iOpenTheUserManagementPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe access denied message should be displayed&amp#27;[0m   &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.theAccessDeniedMessageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:48 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:48 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Asisten can access approvals queue" classname="Role based access control" time="3.36">
+    <system-out><![CDATA[
+Scenario: Asisten can access approvals queue        &amp#27;[90m# features/role-access.feature:11&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as asisten&amp#27;[0m                   &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsAsisten()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the approvals queue page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.iOpenTheApprovalsQueuePage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe approvals queue page should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.theApprovalsQueuePageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:52 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:52 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Admin can access user management page" classname="Role based access control" time="3.39">
+    <system-out><![CDATA[
+Scenario: Admin can access user management page     &amp#27;[90m# features/role-access.feature:16&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as admin&amp#27;[0m                     &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsAdmin()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the user management page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.iOpenTheUserManagementPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user management page should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.theUserManagementPageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:55 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:55 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Admin can access reports page" classname="Role based access control" time="3.511">
+    <system-out><![CDATA[
+Scenario: Admin can access reports page     &amp#27;[90m# features/role-access.feature:21&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am logged in as admin&amp#27;[0m             &amp#27;[90m# com.pad2lab.steps.AuthAndDashboardSteps.iAmLoggedInAsAdmin()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI open the reports page&amp#27;[0m              &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.iOpenTheReportsPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe reports page should be displayed&amp#27;[0m &amp#27;[90m# com.pad2lab.steps.RoleAccessSteps.theReportsPageShouldBeDisplayed()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Jun 20, 2026 9:22:58 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 20, 2026 9:22:58 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.115. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
